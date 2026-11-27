@@ -14,6 +14,12 @@ namespace SistemaIntegralGraficacion
 
             var imagenes3D = new Modulos.ModuloImagenes3D { Dock = DockStyle.Fill };
             tabImagenes3D.Controls.Add(imagenes3D);
+
+            var subAnimacion = new TabControl { Dock = DockStyle.Fill };
+            var pagina3D = new TabPage("Animación 3D");
+            pagina3D.Controls.Add(new Modulos.ModuloAnimacion3D { Dock = DockStyle.Fill });
+            subAnimacion.TabPages.Add(pagina3D);
+            tabAnimacion.Controls.Add(subAnimacion);
         }
 
 
