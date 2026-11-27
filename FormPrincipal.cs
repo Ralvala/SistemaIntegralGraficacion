@@ -11,7 +11,11 @@ namespace SistemaIntegralGraficacion
 
             var curvas = new Modulos.ModuloCurvas { Dock = DockStyle.Fill };
             tabCurvas.Controls.Add(curvas);
+
+            var imagenes3D = new Modulos.ModuloImagenes3D { Dock = DockStyle.Fill };
+            tabImagenes3D.Controls.Add(imagenes3D);
         }
+
 
         private void tabColores_Click(object sender, EventArgs e)
         {
