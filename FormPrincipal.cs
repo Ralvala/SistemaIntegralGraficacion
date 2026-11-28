@@ -20,6 +20,8 @@ namespace SistemaIntegralGraficacion
 
             var subAnimacion = new TabControl { Dock = DockStyle.Fill };
             AgregarPagina(subAnimacion, "Pac-Man TESE", new Modulos.ModuloPacman());
+            AgregarPagina(subAnimacion, "Fórmula 1", new Modulos.ModuloFormula1());
+            AgregarPagina(subAnimacion, "Misión Orión", new Modulos.ModuloOrion());
             AgregarPagina(subAnimacion, "Bicicleta", new Modulos.ModuloBicicleta());
             AgregarPagina(subAnimacion, "Buscaminas TESE", new Modulos.ModuloBuscaminas());
             AgregarPagina(subAnimacion, "Animación 3D", new Modulos.ModuloAnimacion3D());
