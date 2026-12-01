@@ -7,7 +7,7 @@ CARLOS ANTONIO PINDTER GOMEZ
 ISRAEL ISAAC GUTIÉRREZ VILLEGAS
 2 de diciembre de 2026
 Documentación
-Memoria técnica (modelo en cascada): carpeta `docs/` → `Memoria\_Tecnica\_Sistema\_Integral\_Graficacion.docx`
+Memoria técnica (modelo en cascada): carpeta `docs/` → `Memoria_Tecnica_Sistema_Integral_Graficacion.pdf`
 Código fuente documentado: carpetas `Logica/` y `Modulos/`
 Ejecutable: sección Releases del repositorio (archivo `.zip`)
 Módulos
